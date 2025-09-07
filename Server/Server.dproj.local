@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2024/08/30 22:25:45.000.184,=C:\Users\Cesário\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/02/26 21:23:53.000.470,=C:\Users\Cesário\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/02/26 21:26:19.000.639,C:\Users\Cesário\Documents\Embarcadero\Studio\Projects\Unit2.dfm=D:\Projeto Restaurante\Server\UPrincipal.dfm</Transaction>
+    <Transaction>2025/02/26 21:26:19.000.639,C:\Users\Cesário\Documents\Embarcadero\Studio\Projects\Unit2.pas=D:\Projeto Restaurante\Server\UPrincipal.pas</Transaction>
+    <Transaction>2025/02/26 21:26:22.000.576,C:\Users\Cesário\Documents\Embarcadero\Studio\Projects\Project1.dproj=D:\Projeto Restaurante\Server\Project1.dproj</Transaction>
+    <Transaction>2025/02/26 22:21:44.000.058,=D:\Projeto Restaurante\Server\Unit1.pas</Transaction>
+    <Transaction>2025/02/26 22:23:15.000.793,D:\Projeto Restaurante\Server\Unit1.dfm=D:\Projeto Restaurante\Server\UDMDados.dfm</Transaction>
+    <Transaction>2025/02/26 22:23:15.000.793,D:\Projeto Restaurante\Server\Unit1.pas=D:\Projeto Restaurante\Server\UDMDados.pas</Transaction>
+    <Transaction>2025/02/26 22:24:28.000.780,D:\Projeto Restaurante\Server\Project1.dproj=D:\Projeto Restaurante\Server\Server.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

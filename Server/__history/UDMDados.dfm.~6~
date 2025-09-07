@@ -1,0 +1,20 @@
+object DMDados: TDMDados
+  Height = 480
+  Width = 640
+  object FDConnection1: TFDConnection
+    Params.Strings = (
+      'Database=restaurante'
+      'User_Name=root'
+      'DriverID=MySQL')
+    Connected = True
+    Left = 216
+    Top = 24
+  end
+  object QDados: TFDQuery
+    Connection = FDConnection1
+    SQL.Strings = (
+      'select * from categoria order by nome')
+    Left = 328
+    Top = 104
+  end
+end

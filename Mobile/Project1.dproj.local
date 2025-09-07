@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2024/08/30 22:25:45.000.184,=C:\Users\Cesário\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/02/19 21:33:57.000.710,=C:\Users\Cesário\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/02/19 22:34:38.000.695,D:\Projeto Restaurante\Unit2.pas=C:\Users\Cesário\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/02/19 22:34:38.000.695,D:\Projeto Restaurante\Unit2.fmx=C:\Users\Cesário\Documents\Embarcadero\Studio\Projects\Unit2.fmx</Transaction>
+    <Transaction>2025/02/19 22:34:41.000.249,D:\Projeto Restaurante\Project1.dproj=C:\Users\Cesário\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2025/02/20 19:40:35.000.420,=D:\Projeto Restaurante\Unit1.pas</Transaction>
+    <Transaction>2025/02/20 19:43:09.000.545,D:\Projeto Restaurante\Unit1.fmx=D:\Projeto Restaurante\UFrameCategoria.fmx</Transaction>
+    <Transaction>2025/02/20 19:43:09.000.545,D:\Projeto Restaurante\Unit1.pas=D:\Projeto Restaurante\UFrameCategoria.pas</Transaction>
+    <Transaction>2025/03/13 21:20:03.000.651,=D:\Projeto Restaurante\Mobile\Unit1.pas</Transaction>
+    <Transaction>2025/03/13 21:21:39.000.441,D:\Projeto Restaurante\Mobile\Unit1.pas=D:\Projeto Restaurante\Mobile\UFrameProdutos.pas</Transaction>
+    <Transaction>2025/03/13 21:21:39.000.441,D:\Projeto Restaurante\Mobile\Unit1.fmx=D:\Projeto Restaurante\Mobile\UFrameProdutos.fmx</Transaction>
+    <Transaction>2025/04/01 20:05:01.000.980,=D:\Projeto Restaurante\Mobile\Unit1.pas</Transaction>
+    <Transaction>2025/04/01 20:37:53.000.863,D:\Projeto Restaurante\Mobile\UFameCarrinho.fmx=D:\Projeto Restaurante\Mobile\Unit1.fmx</Transaction>
+    <Transaction>2025/04/01 20:37:53.000.863,D:\Projeto Restaurante\Mobile\UFameCarrinho.pas=D:\Projeto Restaurante\Mobile\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>
